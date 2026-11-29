@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-11-28T08:17:36Z",
+  "generated_at": "2026-11-29T07:50:58Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "today wordle hints",
+      "topic": "blake lively",
       "tags": [
-        "todaywordlehints",
-        "todaywordle",
+        "blakelively",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "demi lovato",
+      "topic": "fortnite ending",
       "tags": [
-        "demilovato",
+        "fortniteending",
         "viral",
         "trending",
         "fyp"
@@ -28,10 +28,10 @@
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "gta 6 fits",
+      "topic": "guardians of the galaxy",
       "tags": [
-        "gta6fits",
-        "gta6",
+        "guardiansofthegalaxy",
+        "guardiansof",
         "viral",
         "trending"
       ]
@@ -39,32 +39,32 @@
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "prisoners",
+      "topic": "arsenal vs man city",
       "tags": [
-        "prisoners",
+        "arsenalvsmancity",
+        "arsenalvs",
+        "viral",
+        "trending"
+      ]
+    },
+    {
+      "id": 5,
+      "category": "General Viral",
+      "topic": "symbols",
+      "tags": [
+        "symbols",
         "viral",
         "trending",
         "fyp"
       ]
     },
     {
-      "id": 5,
-      "category": "General Viral",
-      "topic": "ocelot jugular gta 6",
-      "tags": [
-        "ocelotjugulargta6",
-        "ocelotjugular",
-        "viral",
-        "trending"
-      ]
-    },
-    {
       "id": 6,
       "category": "General Viral",
-      "topic": "beach hazards statement",
+      "topic": "elon musk starlink iran",
       "tags": [
-        "beachhazardsstatement",
-        "beachhazards",
+        "elonmuskstarlinkiran",
+        "elonmusk",
         "viral",
         "trending"
       ]
@@ -72,9 +72,9 @@
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "xaivian lee",
+      "topic": "powerball lottery",
       "tags": [
-        "xaivianlee",
+        "powerballlottery",
         "viral",
         "trending",
         "fyp"
@@ -83,10 +83,10 @@
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "alaska earthquake center",
+      "topic": "qantas boeing 787",
       "tags": [
-        "alaskaearthquakecenter",
-        "alaskaearthquake",
+        "qantasboeing787",
+        "qantasboeing",
         "viral",
         "trending"
       ]
@@ -94,9 +94,9 @@
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "gordon ramsay",
+      "topic": "chadwick boseman",
       "tags": [
-        "gordonramsay",
+        "chadwickboseman",
         "viral",
         "trending",
         "fyp"
