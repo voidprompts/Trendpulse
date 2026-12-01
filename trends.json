@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-30T08:52:29Z",
+  "generated_at": "2026-12-01T16:29:29Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "housing development",
+      "topic": "azerbaijan",
       "tags": [
-        "housingdevelopment",
+        "azerbaijan",
         "viral",
         "trending",
         "fyp"
@@ -17,21 +17,21 @@
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "housing authority",
+      "topic": "wow forever world server is down",
       "tags": [
-        "housingauthority",
+        "wowforeverworldserverisdown",
+        "wowforever",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "49ers seahawks game gabby williams",
+      "topic": "nintendo zelda ocarina of time",
       "tags": [
-        "49ersseahawksgamegabbywilliams",
-        "49ersseahawks",
+        "nintendozeldaocarinaoftime",
+        "nintendozelda",
         "viral",
         "trending"
       ]
@@ -39,20 +39,20 @@
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "mohsen rezaei",
+      "topic": "fútbol club barcelona",
       "tags": [
-        "mohsenrezaei",
+        "fútbolclubbarcelona",
+        "fútbolclub",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "bank",
+      "topic": "chuck schumer",
       "tags": [
-        "bank",
+        "chuckschumer",
         "viral",
         "trending",
         "fyp"
@@ -61,20 +61,20 @@
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "allison saul boulder city",
+      "topic": "inheritance",
       "tags": [
-        "allisonsaulbouldercity",
-        "allisonsaul",
+        "inheritance",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "boss",
+      "topic": "antavious lane",
       "tags": [
-        "boss",
+        "antaviouslane",
         "viral",
         "trending",
         "fyp"
@@ -83,9 +83,9 @@
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "delimitation bill",
+      "topic": "kyle kennedy",
       "tags": [
-        "delimitationbill",
+        "kylekennedy",
         "viral",
         "trending",
         "fyp"
@@ -94,9 +94,9 @@
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "paul walker",
+      "topic": "christopher walken",
       "tags": [
-        "paulwalker",
+        "christopherwalken",
         "viral",
         "trending",
         "fyp"
