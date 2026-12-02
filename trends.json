@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-01T16:29:29Z",
+  "generated_at": "2026-12-02T21:55:01Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "azerbaijan",
+      "topic": "estêvão willian",
       "tags": [
-        "azerbaijan",
+        "estêvãowillian",
         "viral",
         "trending",
         "fyp"
@@ -17,10 +17,10 @@
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "wow forever world server is down",
+      "topic": "cruz azul vs toluca",
       "tags": [
-        "wowforeverworldserverisdown",
-        "wowforever",
+        "cruzazulvstoluca",
+        "cruzazul",
         "viral",
         "trending"
       ]
@@ -28,10 +28,10 @@
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "nintendo zelda ocarina of time",
+      "topic": "premier league table",
       "tags": [
-        "nintendozeldaocarinaoftime",
-        "nintendozelda",
+        "premierleaguetable",
+        "premierleague",
         "viral",
         "trending"
       ]
@@ -39,20 +39,20 @@
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "fútbol club barcelona",
+      "topic": "costco pokemon",
       "tags": [
-        "fútbolclubbarcelona",
-        "fútbolclub",
+        "costcopokemon",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "chuck schumer",
+      "topic": "now stock",
       "tags": [
-        "chuckschumer",
+        "nowstock",
         "viral",
         "trending",
         "fyp"
@@ -61,20 +61,20 @@
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "inheritance",
+      "topic": "space exploration technologies corp",
       "tags": [
-        "inheritance",
+        "spaceexplorationtechnologiescorp",
+        "spaceexploration",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "antavious lane",
+      "topic": "raphinha",
       "tags": [
-        "antaviouslane",
+        "raphinha",
         "viral",
         "trending",
         "fyp"
@@ -83,9 +83,9 @@
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "kyle kennedy",
+      "topic": "crm stock",
       "tags": [
-        "kylekennedy",
+        "crmstock",
         "viral",
         "trending",
         "fyp"
@@ -94,9 +94,9 @@
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "christopher walken",
+      "topic": "snow stock",
       "tags": [
-        "christopherwalken",
+        "snowstock",
         "viral",
         "trending",
         "fyp"
