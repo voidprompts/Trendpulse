@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-02T21:55:01Z",
+  "generated_at": "2026-12-04T01:21:57Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "estêvão willian",
+      "topic": "clay aiken",
       "tags": [
-        "estêvãowillian",
+        "clayaiken",
         "viral",
         "trending",
         "fyp"
@@ -17,42 +17,42 @@
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "cruz azul vs toluca",
+      "topic": "charissa thompson",
       "tags": [
-        "cruzazulvstoluca",
-        "cruzazul",
-        "viral",
-        "trending"
-      ]
-    },
-    {
-      "id": 3,
-      "category": "General Viral",
-      "topic": "premier league table",
-      "tags": [
-        "premierleaguetable",
-        "premierleague",
-        "viral",
-        "trending"
-      ]
-    },
-    {
-      "id": 4,
-      "category": "General Viral",
-      "topic": "costco pokemon",
-      "tags": [
-        "costcopokemon",
+        "charissathompson",
         "viral",
         "trending",
         "fyp"
       ]
     },
     {
+      "id": 3,
+      "category": "General Viral",
+      "topic": "ryan fitzpatrick",
+      "tags": [
+        "ryanfitzpatrick",
+        "viral",
+        "trending",
+        "fyp"
+      ]
+    },
+    {
+      "id": 4,
+      "category": "General Viral",
+      "topic": "husker volleyball today",
+      "tags": [
+        "huskervolleyballtoday",
+        "huskervolleyball",
+        "viral",
+        "trending"
+      ]
+    },
+    {
       "id": 5,
       "category": "General Viral",
-      "topic": "now stock",
+      "topic": "cj daniels",
       "tags": [
-        "nowstock",
+        "cjdaniels",
         "viral",
         "trending",
         "fyp"
@@ -61,10 +61,10 @@
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "space exploration technologies corp",
+      "topic": "copa mundial de fútbol sub-17",
       "tags": [
-        "spaceexplorationtechnologiescorp",
-        "spaceexploration",
+        "copamundialdefútbolsub17",
+        "copamundial",
         "viral",
         "trending"
       ]
@@ -72,9 +72,9 @@
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "raphinha",
+      "topic": "behemoth",
       "tags": [
-        "raphinha",
+        "behemoth",
         "viral",
         "trending",
         "fyp"
@@ -83,20 +83,20 @@
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "crm stock",
+      "topic": "ohio state bowl game eligibility",
       "tags": [
-        "crmstock",
+        "ohiostatebowlgameeligibility",
+        "ohiostate",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "snow stock",
+      "topic": "jon watts",
       "tags": [
-        "snowstock",
+        "jonwatts",
         "viral",
         "trending",
         "fyp"
