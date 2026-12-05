@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T01:21:57Z",
+  "generated_at": "2026-12-05T08:15:24Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "clay aiken",
+      "topic": "nicki minaj",
       "tags": [
-        "clayaiken",
+        "nickiminaj",
         "viral",
         "trending",
         "fyp"
@@ -17,9 +17,9 @@
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "charissa thompson",
+      "topic": "robin williams",
       "tags": [
-        "charissathompson",
+        "robinwilliams",
         "viral",
         "trending",
         "fyp"
@@ -28,43 +28,43 @@
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "ryan fitzpatrick",
+      "topic": "panchayat season 5",
       "tags": [
-        "ryanfitzpatrick",
-        "viral",
-        "trending",
-        "fyp"
-      ]
-    },
-    {
-      "id": 4,
-      "category": "General Viral",
-      "topic": "husker volleyball today",
-      "tags": [
-        "huskervolleyballtoday",
-        "huskervolleyball",
+        "panchayatseason5",
+        "panchayatseason",
         "viral",
         "trending"
       ]
     },
     {
-      "id": 5,
+      "id": 4,
       "category": "General Viral",
-      "topic": "cj daniels",
+      "topic": "elves brener",
       "tags": [
-        "cjdaniels",
+        "elvesbrener",
         "viral",
         "trending",
         "fyp"
       ]
     },
     {
+      "id": 5,
+      "category": "General Viral",
+      "topic": "brock purdy 49ers",
+      "tags": [
+        "brockpurdy49ers",
+        "brockpurdy",
+        "viral",
+        "trending"
+      ]
+    },
+    {
       "id": 6,
       "category": "General Viral",
-      "topic": "copa mundial de fútbol sub-17",
+      "topic": "mega millions jackpot",
       "tags": [
-        "copamundialdefútbolsub17",
-        "copamundial",
+        "megamillionsjackpot",
+        "megamillions",
         "viral",
         "trending"
       ]
@@ -72,21 +72,21 @@
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "behemoth",
+      "topic": "severe weather forecast",
       "tags": [
-        "behemoth",
+        "severeweatherforecast",
+        "severeweather",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "ohio state bowl game eligibility",
+      "topic": "real estate market",
       "tags": [
-        "ohiostatebowlgameeligibility",
-        "ohiostate",
+        "realestatemarket",
+        "realestate",
         "viral",
         "trending"
       ]
@@ -94,9 +94,9 @@
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "jon watts",
+      "topic": "jafel filho",
       "tags": [
-        "jonwatts",
+        "jafelfilho",
         "viral",
         "trending",
         "fyp"
