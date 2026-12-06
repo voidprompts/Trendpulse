@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-05T08:15:24Z",
+  "generated_at": "2026-12-06T07:59:44Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "nicki minaj",
+      "topic": "sandra bullock",
       "tags": [
-        "nickiminaj",
+        "sandrabullock",
         "viral",
         "trending",
         "fyp"
@@ -17,9 +17,9 @@
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "robin williams",
+      "topic": "jennifer aniston",
       "tags": [
-        "robinwilliams",
+        "jenniferaniston",
         "viral",
         "trending",
         "fyp"
@@ -28,20 +28,20 @@
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "panchayat season 5",
+      "topic": "memphis weather",
       "tags": [
-        "panchayatseason5",
-        "panchayatseason",
+        "memphisweather",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "elves brener",
+      "topic": "swimming",
       "tags": [
-        "elvesbrener",
+        "swimming",
         "viral",
         "trending",
         "fyp"
@@ -50,10 +50,10 @@
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "brock purdy 49ers",
+      "topic": "polar vortex 2026",
       "tags": [
-        "brockpurdy49ers",
-        "brockpurdy",
+        "polarvortex2026",
+        "polarvortex",
         "viral",
         "trending"
       ]
@@ -61,10 +61,10 @@
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "mega millions jackpot",
+      "topic": "beach hazards statement",
       "tags": [
-        "megamillionsjackpot",
-        "megamillions",
+        "beachhazardsstatement",
+        "beachhazards",
         "viral",
         "trending"
       ]
@@ -72,10 +72,10 @@
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "severe weather forecast",
+      "topic": "game awards 2026",
       "tags": [
-        "severeweatherforecast",
-        "severeweather",
+        "gameawards2026",
+        "gameawards",
         "viral",
         "trending"
       ]
@@ -83,20 +83,20 @@
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "real estate market",
+      "topic": "siloam springs",
       "tags": [
-        "realestatemarket",
-        "realestate",
+        "siloamsprings",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "jafel filho",
+      "topic": "ultra",
       "tags": [
-        "jafelfilho",
+        "ultra",
         "viral",
         "trending",
         "fyp"
