@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-06T07:59:44Z",
+  "generated_at": "2026-12-07T08:47:47Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "sandra bullock",
+      "topic": "fitness",
       "tags": [
-        "sandrabullock",
+        "fitness",
         "viral",
         "trending",
         "fyp"
@@ -17,9 +17,9 @@
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "jennifer aniston",
+      "topic": "balun",
       "tags": [
-        "jenniferaniston",
+        "balun",
         "viral",
         "trending",
         "fyp"
@@ -28,20 +28,20 @@
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "memphis weather",
+      "topic": "jo bachay hain sang samait lo",
       "tags": [
-        "memphisweather",
+        "jobachayhainsangsamaitlo",
+        "jobachay",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "swimming",
+      "topic": "game awards",
       "tags": [
-        "swimming",
+        "gameawards",
         "viral",
         "trending",
         "fyp"
@@ -50,21 +50,21 @@
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "polar vortex 2026",
+      "topic": "sam altman",
       "tags": [
-        "polarvortex2026",
-        "polarvortex",
+        "samaltman",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "beach hazards statement",
+      "topic": "nvidia stock market",
       "tags": [
-        "beachhazardsstatement",
-        "beachhazards",
+        "nvidiastockmarket",
+        "nvidiastock",
         "viral",
         "trending"
       ]
@@ -72,20 +72,20 @@
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "game awards 2026",
+      "topic": "john wick",
       "tags": [
-        "gameawards2026",
-        "gameawards",
+        "johnwick",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "siloam springs",
+      "topic": "vladimir putin",
       "tags": [
-        "siloamsprings",
+        "vladimirputin",
         "viral",
         "trending",
         "fyp"
@@ -94,12 +94,12 @@
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "ultra",
+      "topic": "final fantasy vii 2027 midgar return",
       "tags": [
-        "ultra",
+        "finalfantasyvii2027midgarreturn",
+        "finalfantasy",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     }
   ]
