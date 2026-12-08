@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-07T08:47:47Z",
+  "generated_at": "2026-12-08T11:09:28Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "fitness",
+      "topic": "tracker - season 4",
       "tags": [
-        "fitness",
+        "trackerseason4",
+        "tracker",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "balun",
+      "topic": "aircraft carrier",
       "tags": [
-        "balun",
+        "aircraftcarrier",
         "viral",
         "trending",
         "fyp"
@@ -28,10 +28,10 @@
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "jo bachay hain sang samait lo",
+      "topic": "gta 6 update",
       "tags": [
-        "jobachayhainsangsamaitlo",
-        "jobachay",
+        "gta6update",
+        "gta6",
         "viral",
         "trending"
       ]
@@ -39,9 +39,9 @@
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "game awards",
+      "topic": "embezzle",
       "tags": [
-        "gameawards",
+        "embezzle",
         "viral",
         "trending",
         "fyp"
@@ -50,9 +50,9 @@
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "sam altman",
+      "topic": "dan quinn",
       "tags": [
-        "samaltman",
+        "danquinn",
         "viral",
         "trending",
         "fyp"
@@ -61,31 +61,31 @@
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "nvidia stock market",
+      "topic": "mass lottery",
       "tags": [
-        "nvidiastockmarket",
-        "nvidiastock",
-        "viral",
-        "trending"
-      ]
-    },
-    {
-      "id": 7,
-      "category": "General Viral",
-      "topic": "john wick",
-      "tags": [
-        "johnwick",
+        "masslottery",
         "viral",
         "trending",
         "fyp"
       ]
     },
     {
+      "id": 7,
+      "category": "General Viral",
+      "topic": "nvidia stock 2030 price prediction",
+      "tags": [
+        "nvidiastock2030priceprediction",
+        "nvidiastock",
+        "viral",
+        "trending"
+      ]
+    },
+    {
       "id": 8,
       "category": "General Viral",
-      "topic": "vladimir putin",
+      "topic": "forecast",
       "tags": [
-        "vladimirputin",
+        "forecast",
         "viral",
         "trending",
         "fyp"
@@ -94,12 +94,12 @@
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "final fantasy vii 2027 midgar return",
+      "topic": "tuten",
       "tags": [
-        "finalfantasyvii2027midgarreturn",
-        "finalfantasy",
+        "tuten",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     }
   ]
