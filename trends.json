@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-10T14:45:46Z",
+  "generated_at": "2026-12-11T15:36:17Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "fbi director kash patel",
+      "topic": "teri hatcher",
       "tags": [
-        "fbidirectorkashpatel",
-        "fbidirector",
+        "terihatcher",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "jake spavital",
+      "topic": "matt patricia",
       "tags": [
-        "jakespavital",
+        "mattpatricia",
         "viral",
         "trending",
         "fyp"
@@ -28,10 +28,10 @@
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "prince harry, duke of sussex",
+      "topic": "national championship chances ap poll",
       "tags": [
-        "princeharrydukeofsussex",
-        "princeharry",
+        "nationalchampionshipchancesappoll",
+        "nationalchampionship",
         "viral",
         "trending"
       ]
@@ -39,9 +39,9 @@
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "china",
+      "topic": "passport data",
       "tags": [
-        "china",
+        "passportdata",
         "viral",
         "trending",
         "fyp"
@@ -50,9 +50,9 @@
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "julianne moore",
+      "topic": "winston duke",
       "tags": [
-        "juliannemoore",
+        "winstonduke",
         "viral",
         "trending",
         "fyp"
@@ -61,31 +61,31 @@
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "lily collins",
+      "topic": "find my app police raid",
       "tags": [
-        "lilycollins",
+        "findmyapppoliceraid",
+        "findmy",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "hayley atwell",
+      "topic": "al kholood vs al-hilal",
       "tags": [
-        "hayleyatwell",
+        "alkholoodvsalhilal",
+        "alkholood",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "economic calendar",
+      "topic": "rei sakamoto",
       "tags": [
-        "economiccalendar",
+        "reisakamoto",
         "viral",
         "trending",
         "fyp"
@@ -94,12 +94,12 @@
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "128 million powerball prize",
+      "topic": "wccftech",
       "tags": [
-        "128millionpowerballprize",
-        "128million",
+        "wccftech",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     }
   ]
