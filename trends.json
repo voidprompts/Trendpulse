@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-11T15:36:17Z",
+  "generated_at": "2026-12-12T14:59:51Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "teri hatcher",
+      "topic": "villarreal - rayo vallecano",
       "tags": [
-        "terihatcher",
-        "viral",
-        "trending",
-        "fyp"
-      ]
-    },
-    {
-      "id": 2,
-      "category": "General Viral",
-      "topic": "matt patricia",
-      "tags": [
-        "mattpatricia",
-        "viral",
-        "trending",
-        "fyp"
-      ]
-    },
-    {
-      "id": 3,
-      "category": "General Viral",
-      "topic": "national championship chances ap poll",
-      "tags": [
-        "nationalchampionshipchancesappoll",
-        "nationalchampionship",
+        "villarrealrayovallecano",
+        "villarreal",
         "viral",
         "trending"
       ]
     },
     {
+      "id": 2,
+      "category": "General Viral",
+      "topic": "gta 6 losing metacritic record",
+      "tags": [
+        "gta6losingmetacriticrecord",
+        "gta6",
+        "viral",
+        "trending"
+      ]
+    },
+    {
+      "id": 3,
+      "category": "General Viral",
+      "topic": "jd",
+      "tags": [
+        "jd",
+        "viral",
+        "trending",
+        "fyp"
+      ]
+    },
+    {
       "id": 4,
       "category": "General Viral",
-      "topic": "passport data",
+      "topic": "covid-19",
       "tags": [
-        "passportdata",
+        "covid19",
         "viral",
         "trending",
         "fyp"
@@ -50,21 +50,21 @@
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "winston duke",
+      "topic": "west ham vs bristol city",
       "tags": [
-        "winstonduke",
+        "westhamvsbristolcity",
+        "westham",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "find my app police raid",
+      "topic": "gma deals and steals",
       "tags": [
-        "findmyapppoliceraid",
-        "findmy",
+        "gmadealsandsteals",
+        "gmadeals",
         "viral",
         "trending"
       ]
@@ -72,10 +72,10 @@
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "al kholood vs al-hilal",
+      "topic": "wolves vs millwall",
       "tags": [
-        "alkholoodvsalhilal",
-        "alkholood",
+        "wolvesvsmillwall",
+        "wolvesvs",
         "viral",
         "trending"
       ]
@@ -83,20 +83,20 @@
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "rei sakamoto",
+      "topic": "federal reserve retirement savings data",
       "tags": [
-        "reisakamoto",
+        "federalreserveretirementsavingsdata",
+        "federalreserve",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "wccftech",
+      "topic": "houston weather",
       "tags": [
-        "wccftech",
+        "houstonweather",
         "viral",
         "trending",
         "fyp"
