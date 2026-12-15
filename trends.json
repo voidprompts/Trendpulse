@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-14T14:44:30Z",
+  "generated_at": "2026-12-15T19:46:13Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "jamey johnson cancelled tour dates",
+      "topic": "oscars shortlist",
       "tags": [
-        "jameyjohnsoncancelledtourdates",
-        "jameyjohnson",
-        "viral",
-        "trending"
-      ]
-    },
-    {
-      "id": 2,
-      "category": "General Viral",
-      "topic": "regina king",
-      "tags": [
-        "reginaking",
+        "oscarsshortlist",
         "viral",
         "trending",
         "fyp"
       ]
     },
     {
+      "id": 2,
+      "category": "General Viral",
+      "topic": "real saragosse – barcelone",
+      "tags": [
+        "realsaragossebarcelone",
+        "realsaragosse",
+        "viral",
+        "trending"
+      ]
+    },
+    {
       "id": 3,
       "category": "General Viral",
-      "topic": "ba stock",
+      "topic": "will hammond",
       "tags": [
-        "bastock",
+        "willhammond",
         "viral",
         "trending",
         "fyp"
@@ -39,20 +39,20 @@
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "sls stock",
+      "topic": "bologna vs palermo",
       "tags": [
-        "slsstock",
+        "bolognavspalermo",
+        "bolognavs",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "philippe laffont",
+      "topic": "thomas castellanos",
       "tags": [
-        "philippelaffont",
+        "thomascastellanos",
         "viral",
         "trending",
         "fyp"
@@ -61,21 +61,21 @@
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "xbox gta 6 achievement bans",
+      "topic": "malaga fc",
       "tags": [
-        "xboxgta6achievementbans",
-        "xboxgta",
+        "malagafc",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "ufc 336 fight card",
+      "topic": "real zaragoza - barcelona",
       "tags": [
-        "ufc336fightcard",
-        "ufc336",
+        "realzaragozabarcelona",
+        "realzaragoza",
         "viral",
         "trending"
       ]
@@ -83,23 +83,23 @@
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "arabella stanton",
+      "topic": "real zaragoza vs barcelona",
       "tags": [
-        "arabellastanton",
+        "realzaragozavsbarcelona",
+        "realzaragoza",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "politics",
+      "topic": "man city vs bradford city",
       "tags": [
-        "politics",
+        "mancityvsbradfordcity",
+        "mancity",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     }
   ]
