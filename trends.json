@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-15T19:46:13Z",
+  "generated_at": "2026-12-16T11:52:57Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "oscars shortlist",
+      "topic": "wsaz",
       "tags": [
-        "oscarsshortlist",
+        "wsaz",
         "viral",
         "trending",
         "fyp"
@@ -17,20 +17,20 @@
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "real saragosse – barcelone",
+      "topic": "world",
       "tags": [
-        "realsaragossebarcelone",
-        "realsaragosse",
+        "world",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "will hammond",
+      "topic": "connie chung",
       "tags": [
-        "willhammond",
+        "conniechung",
         "viral",
         "trending",
         "fyp"
@@ -39,10 +39,10 @@
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "bologna vs palermo",
+      "topic": "school delays today",
       "tags": [
-        "bolognavspalermo",
-        "bolognavs",
+        "schooldelaystoday",
+        "schooldelays",
         "viral",
         "trending"
       ]
@@ -50,9 +50,9 @@
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "thomas castellanos",
+      "topic": "météo",
       "tags": [
-        "thomascastellanos",
+        "météo",
         "viral",
         "trending",
         "fyp"
@@ -61,9 +61,9 @@
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "malaga fc",
+      "topic": "daniel ortega",
       "tags": [
-        "malagafc",
+        "danielortega",
         "viral",
         "trending",
         "fyp"
@@ -72,10 +72,10 @@
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "real zaragoza - barcelona",
+      "topic": "gta 6 march 2027",
       "tags": [
-        "realzaragozabarcelona",
-        "realzaragoza",
+        "gta6march2027",
+        "gta6",
         "viral",
         "trending"
       ]
@@ -83,21 +83,21 @@
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "real zaragoza vs barcelona",
+      "topic": "russell brand",
       "tags": [
-        "realzaragozavsbarcelona",
-        "realzaragoza",
+        "russellbrand",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "man city vs bradford city",
+      "topic": "whats the weather",
       "tags": [
-        "mancityvsbradfordcity",
-        "mancity",
+        "whatstheweather",
+        "whatsthe",
         "viral",
         "trending"
       ]
