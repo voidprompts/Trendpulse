@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-16T11:52:57Z",
+  "generated_at": "2026-12-17T06:24:37Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "wsaz",
+      "topic": "sara duterte impeachment update",
       "tags": [
-        "wsaz",
+        "saraduterteimpeachmentupdate",
+        "saraduterte",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "world",
+      "topic": "insurance",
       "tags": [
-        "world",
+        "insurance",
         "viral",
         "trending",
         "fyp"
@@ -28,9 +28,9 @@
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "connie chung",
+      "topic": "mitch marner",
       "tags": [
-        "conniechung",
+        "mitchmarner",
         "viral",
         "trending",
         "fyp"
@@ -39,20 +39,20 @@
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "school delays today",
+      "topic": "jonah hill",
       "tags": [
-        "schooldelaystoday",
-        "schooldelays",
+        "jonahhill",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "météo",
+      "topic": "portos",
       "tags": [
-        "météo",
+        "portos",
         "viral",
         "trending",
         "fyp"
@@ -61,9 +61,9 @@
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "daniel ortega",
+      "topic": "sentry",
       "tags": [
-        "danielortega",
+        "sentry",
         "viral",
         "trending",
         "fyp"
@@ -72,32 +72,32 @@
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "gta 6 march 2027",
+      "topic": "andrew garfield",
       "tags": [
-        "gta6march2027",
-        "gta6",
-        "viral",
-        "trending"
-      ]
-    },
-    {
-      "id": 8,
-      "category": "General Viral",
-      "topic": "russell brand",
-      "tags": [
-        "russellbrand",
+        "andrewgarfield",
         "viral",
         "trending",
         "fyp"
       ]
     },
     {
+      "id": 8,
+      "category": "General Viral",
+      "topic": "ny islanders vs colorado avalanche",
+      "tags": [
+        "nyislandersvscoloradoavalanche",
+        "nyislanders",
+        "viral",
+        "trending"
+      ]
+    },
+    {
       "id": 9,
       "category": "General Viral",
-      "topic": "whats the weather",
+      "topic": "donald trump g20 summit",
       "tags": [
-        "whatstheweather",
-        "whatsthe",
+        "donaldtrumpg20summit",
+        "donaldtrump",
         "viral",
         "trending"
       ]
