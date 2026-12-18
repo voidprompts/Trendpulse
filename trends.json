@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-17T06:24:37Z",
+  "generated_at": "2026-12-18T05:46:36Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "sara duterte impeachment update",
+      "topic": "tom hiddleston",
       "tags": [
-        "saraduterteimpeachmentupdate",
-        "saraduterte",
+        "tomhiddleston",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "insurance",
+      "topic": "kendall jenner",
       "tags": [
-        "insurance",
+        "kendalljenner",
         "viral",
         "trending",
         "fyp"
@@ -28,9 +28,9 @@
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "mitch marner",
+      "topic": "loki",
       "tags": [
-        "mitchmarner",
+        "loki",
         "viral",
         "trending",
         "fyp"
@@ -39,31 +39,31 @@
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "jonah hill",
+      "topic": "next marvel movie after doomsday",
       "tags": [
-        "jonahhill",
+        "nextmarvelmovieafterdoomsday",
+        "nextmarvel",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "portos",
+      "topic": "green card social media requirement",
       "tags": [
-        "portos",
+        "greencardsocialmediarequirement",
+        "greencard",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "sentry",
+      "topic": "vanessa kirby",
       "tags": [
-        "sentry",
+        "vanessakirby",
         "viral",
         "trending",
         "fyp"
@@ -72,9 +72,9 @@
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "andrew garfield",
+      "topic": "rich eisen",
       "tags": [
-        "andrewgarfield",
+        "richeisen",
         "viral",
         "trending",
         "fyp"
@@ -83,23 +83,23 @@
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "ny islanders vs colorado avalanche",
+      "topic": "viola davis",
       "tags": [
-        "nyislandersvscoloradoavalanche",
-        "nyislanders",
+        "violadavis",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "donald trump g20 summit",
+      "topic": "anya taylor-joy",
       "tags": [
-        "donaldtrumpg20summit",
-        "donaldtrump",
+        "anyataylorjoy",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     }
   ]
