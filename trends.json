@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T05:46:36Z",
+  "generated_at": "2026-12-19T05:37:29Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "tom hiddleston",
+      "topic": "quinn finley",
       "tags": [
-        "tomhiddleston",
+        "quinnfinley",
         "viral",
         "trending",
         "fyp"
@@ -17,9 +17,9 @@
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "kendall jenner",
+      "topic": "emma stone",
       "tags": [
-        "kendalljenner",
+        "emmastone",
         "viral",
         "trending",
         "fyp"
@@ -28,9 +28,9 @@
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "loki",
+      "topic": "lindsay lohan",
       "tags": [
-        "loki",
+        "lindsaylohan",
         "viral",
         "trending",
         "fyp"
@@ -39,10 +39,10 @@
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "next marvel movie after doomsday",
+      "topic": "southern university basketball",
       "tags": [
-        "nextmarvelmovieafterdoomsday",
-        "nextmarvel",
+        "southernuniversitybasketball",
+        "southernuniversity",
         "viral",
         "trending"
       ]
@@ -50,20 +50,20 @@
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "green card social media requirement",
+      "topic": "who won?",
       "tags": [
-        "greencardsocialmediarequirement",
-        "greencard",
+        "whowon",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "vanessa kirby",
+      "topic": "simu liu",
       "tags": [
-        "vanessakirby",
+        "simuliu",
         "viral",
         "trending",
         "fyp"
@@ -72,9 +72,9 @@
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "rich eisen",
+      "topic": "내일 날씨",
       "tags": [
-        "richeisen",
+        "내일날씨",
         "viral",
         "trending",
         "fyp"
@@ -83,20 +83,20 @@
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "viola davis",
+      "topic": "marvel secret wars release date",
       "tags": [
-        "violadavis",
+        "marvelsecretwarsreleasedate",
+        "marvelsecret",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "anya taylor-joy",
+      "topic": "matt weiner",
       "tags": [
-        "anyataylorjoy",
+        "mattweiner",
         "viral",
         "trending",
         "fyp"
