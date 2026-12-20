@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19T05:37:29Z",
+  "generated_at": "2026-12-20T05:30:11Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "quinn finley",
+      "topic": "howard lutnick",
       "tags": [
-        "quinnfinley",
+        "howardlutnick",
         "viral",
         "trending",
         "fyp"
@@ -17,20 +17,20 @@
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "emma stone",
+      "topic": "san jose sharks",
       "tags": [
-        "emmastone",
+        "sanjosesharks",
+        "sanjose",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "lindsay lohan",
+      "topic": "dinghy",
       "tags": [
-        "lindsaylohan",
+        "dinghy",
         "viral",
         "trending",
         "fyp"
@@ -38,39 +38,6 @@
     },
     {
       "id": 4,
-      "category": "General Viral",
-      "topic": "southern university basketball",
-      "tags": [
-        "southernuniversitybasketball",
-        "southernuniversity",
-        "viral",
-        "trending"
-      ]
-    },
-    {
-      "id": 5,
-      "category": "General Viral",
-      "topic": "who won?",
-      "tags": [
-        "whowon",
-        "viral",
-        "trending",
-        "fyp"
-      ]
-    },
-    {
-      "id": 6,
-      "category": "General Viral",
-      "topic": "simu liu",
-      "tags": [
-        "simuliu",
-        "viral",
-        "trending",
-        "fyp"
-      ]
-    },
-    {
-      "id": 7,
       "category": "General Viral",
       "topic": "내일 날씨",
       "tags": [
@@ -81,22 +48,55 @@
       ]
     },
     {
-      "id": 8,
+      "id": 5,
       "category": "General Viral",
-      "topic": "marvel secret wars release date",
+      "topic": "deadpool",
       "tags": [
-        "marvelsecretwarsreleasedate",
-        "marvelsecret",
+        "deadpool",
+        "viral",
+        "trending",
+        "fyp"
+      ]
+    },
+    {
+      "id": 6,
+      "category": "General Viral",
+      "topic": "miami coach",
+      "tags": [
+        "miamicoach",
+        "viral",
+        "trending",
+        "fyp"
+      ]
+    },
+    {
+      "id": 7,
+      "category": "General Viral",
+      "topic": "miami head coach",
+      "tags": [
+        "miamiheadcoach",
+        "miamihead",
         "viral",
         "trending"
       ]
     },
     {
+      "id": 8,
+      "category": "General Viral",
+      "topic": "dampier",
+      "tags": [
+        "dampier",
+        "viral",
+        "trending",
+        "fyp"
+      ]
+    },
+    {
       "id": 9,
       "category": "General Viral",
-      "topic": "matt weiner",
+      "topic": "colman domingo",
       "tags": [
-        "mattweiner",
+        "colmandomingo",
         "viral",
         "trending",
         "fyp"
