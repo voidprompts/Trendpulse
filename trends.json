@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-20T05:30:11Z",
+  "generated_at": "2026-12-21T06:04:38Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "howard lutnick",
+      "topic": "nz vs aus",
       "tags": [
-        "howardlutnick",
+        "nzvsaus",
+        "nzvs",
+        "viral",
+        "trending"
+      ]
+    },
+    {
+      "id": 2,
+      "category": "General Viral",
+      "topic": "latveria",
+      "tags": [
+        "latveria",
         "viral",
         "trending",
         "fyp"
       ]
     },
     {
-      "id": 2,
-      "category": "General Viral",
-      "topic": "san jose sharks",
-      "tags": [
-        "sanjosesharks",
-        "sanjose",
-        "viral",
-        "trending"
-      ]
-    },
-    {
       "id": 3,
       "category": "General Viral",
-      "topic": "dinghy",
+      "topic": "namor",
       "tags": [
-        "dinghy",
+        "namor",
         "viral",
         "trending",
         "fyp"
@@ -39,9 +39,9 @@
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "내일 날씨",
+      "topic": "jeremiah fears",
       "tags": [
-        "내일날씨",
+        "jeremiahfears",
         "viral",
         "trending",
         "fyp"
@@ -50,9 +50,9 @@
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "deadpool",
+      "topic": "janelle brown",
       "tags": [
-        "deadpool",
+        "janellebrown",
         "viral",
         "trending",
         "fyp"
@@ -61,9 +61,9 @@
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "miami coach",
+      "topic": "pike",
       "tags": [
-        "miamicoach",
+        "pike",
         "viral",
         "trending",
         "fyp"
@@ -72,10 +72,10 @@
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "miami head coach",
+      "topic": "pge power outage",
       "tags": [
-        "miamiheadcoach",
-        "miamihead",
+        "pgepoweroutage",
+        "pgepower",
         "viral",
         "trending"
       ]
@@ -83,9 +83,9 @@
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "dampier",
+      "topic": "brad bird",
       "tags": [
-        "dampier",
+        "bradbird",
         "viral",
         "trending",
         "fyp"
@@ -94,9 +94,9 @@
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "colman domingo",
+      "topic": "saniyah hall",
       "tags": [
-        "colmandomingo",
+        "saniyahhall",
         "viral",
         "trending",
         "fyp"
