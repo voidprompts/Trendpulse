@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-21T06:04:38Z",
+  "generated_at": "2026-12-22T06:56:46Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "nz vs aus",
+      "topic": "masayoshi yokoyama",
       "tags": [
-        "nzvsaus",
-        "nzvs",
+        "masayoshiyokoyama",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "latveria",
+      "topic": "elijah wood",
       "tags": [
-        "latveria",
+        "elijahwood",
         "viral",
         "trending",
         "fyp"
@@ -28,9 +28,9 @@
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "namor",
+      "topic": "cedric doumbe",
       "tags": [
-        "namor",
+        "cedricdoumbe",
         "viral",
         "trending",
         "fyp"
@@ -39,9 +39,9 @@
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "jeremiah fears",
+      "topic": "gen x",
       "tags": [
-        "jeremiahfears",
+        "genx",
         "viral",
         "trending",
         "fyp"
@@ -50,9 +50,9 @@
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "janelle brown",
+      "topic": "brisbane bullets",
       "tags": [
-        "janellebrown",
+        "brisbanebullets",
         "viral",
         "trending",
         "fyp"
@@ -61,23 +61,23 @@
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "pike",
+      "topic": "weather los angeles",
       "tags": [
-        "pike",
+        "weatherlosangeles",
+        "weatherlos",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "pge power outage",
+      "topic": "dune 1984",
       "tags": [
-        "pgepoweroutage",
-        "pgepower",
+        "dune1984",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
@@ -94,9 +94,9 @@
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "saniyah hall",
+      "topic": "phoenix weather",
       "tags": [
-        "saniyahhall",
+        "phoenixweather",
         "viral",
         "trending",
         "fyp"
