@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-23T06:24:57Z",
+  "generated_at": "2026-12-24T06:34:32Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "silksong steelslayer",
+      "topic": "kiyan anthony",
       "tags": [
-        "silksongsteelslayer",
+        "kiyananthony",
         "viral",
         "trending",
         "fyp"
@@ -17,31 +17,31 @@
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "morez johnson jr.",
+      "topic": "toyotarou",
       "tags": [
-        "morezjohnsonjr",
-        "morezjohnson",
-        "viral",
-        "trending"
-      ]
-    },
-    {
-      "id": 3,
-      "category": "General Viral",
-      "topic": "ralph fiennes",
-      "tags": [
-        "ralphfiennes",
+        "toyotarou",
         "viral",
         "trending",
         "fyp"
       ]
     },
     {
+      "id": 3,
+      "category": "General Viral",
+      "topic": "is there end credit scene for doomsday",
+      "tags": [
+        "isthereendcreditscenefordoomsday",
+        "isthere",
+        "viral",
+        "trending"
+      ]
+    },
+    {
       "id": 4,
       "category": "General Viral",
-      "topic": "rosalia",
+      "topic": "warriors",
       "tags": [
-        "rosalia",
+        "warriors",
         "viral",
         "trending",
         "fyp"
@@ -50,9 +50,9 @@
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "ky3 weather",
+      "topic": "matt damon",
       "tags": [
-        "ky3weather",
+        "mattdamon",
         "viral",
         "trending",
         "fyp"
@@ -61,20 +61,20 @@
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "rick",
+      "topic": "anthropic claude opus 5.6",
       "tags": [
-        "rick",
+        "anthropicclaudeopus56",
+        "anthropicclaude",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "will smith",
+      "topic": "caleb martin",
       "tags": [
-        "willsmith",
+        "calebmartin",
         "viral",
         "trending",
         "fyp"
@@ -83,9 +83,9 @@
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "smiths",
+      "topic": "darius acuff",
       "tags": [
-        "smiths",
+        "dariusacuff",
         "viral",
         "trending",
         "fyp"
@@ -94,12 +94,12 @@
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "weather tornado watch",
+      "topic": "brook lopez",
       "tags": [
-        "weathertornadowatch",
-        "weathertornado",
+        "brooklopez",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     }
   ]
