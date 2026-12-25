@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-24T06:34:32Z",
+  "generated_at": "2026-12-25T06:47:49Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "kiyan anthony",
+      "topic": "bowl game",
       "tags": [
-        "kiyananthony",
+        "bowlgame",
         "viral",
         "trending",
         "fyp"
@@ -17,9 +17,9 @@
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "toyotarou",
+      "topic": "celine dion",
       "tags": [
-        "toyotarou",
+        "celinedion",
         "viral",
         "trending",
         "fyp"
@@ -28,10 +28,10 @@
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "is there end credit scene for doomsday",
+      "topic": "jorge ortiz de pinedo",
       "tags": [
-        "isthereendcreditscenefordoomsday",
-        "isthere",
+        "jorgeortizdepinedo",
+        "jorgeortiz",
         "viral",
         "trending"
       ]
@@ -39,20 +39,20 @@
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "warriors",
+      "topic": "power outage nyc",
       "tags": [
-        "warriors",
+        "poweroutagenyc",
+        "poweroutage",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "matt damon",
+      "topic": "fireworks",
       "tags": [
-        "mattdamon",
+        "fireworks",
         "viral",
         "trending",
         "fyp"
@@ -61,10 +61,10 @@
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "anthropic claude opus 5.6",
+      "topic": "miami heat dancer collapse",
       "tags": [
-        "anthropicclaudeopus56",
-        "anthropicclaude",
+        "miamiheatdancercollapse",
+        "miamiheat",
         "viral",
         "trending"
       ]
@@ -72,9 +72,9 @@
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "caleb martin",
+      "topic": "gabriel iglesias",
       "tags": [
-        "calebmartin",
+        "gabrieliglesias",
         "viral",
         "trending",
         "fyp"
@@ -83,9 +83,9 @@
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "darius acuff",
+      "topic": "florence pugh",
       "tags": [
-        "dariusacuff",
+        "florencepugh",
         "viral",
         "trending",
         "fyp"
@@ -94,9 +94,9 @@
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "brook lopez",
+      "topic": "brooke shields",
       "tags": [
-        "brooklopez",
+        "brookeshields",
         "viral",
         "trending",
         "fyp"
