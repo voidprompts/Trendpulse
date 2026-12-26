@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-25T06:47:49Z",
+  "generated_at": "2026-12-26T06:29:15Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "bowl game",
+      "topic": "seth meyers",
       "tags": [
-        "bowlgame",
+        "sethmeyers",
         "viral",
         "trending",
         "fyp"
@@ -17,9 +17,9 @@
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "celine dion",
+      "topic": "julian strawther",
       "tags": [
-        "celinedion",
+        "julianstrawther",
         "viral",
         "trending",
         "fyp"
@@ -28,31 +28,31 @@
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "jorge ortiz de pinedo",
+      "topic": "martin short",
       "tags": [
-        "jorgeortizdepinedo",
-        "jorgeortiz",
+        "martinshort",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "power outage nyc",
+      "topic": "charles bassey",
       "tags": [
-        "poweroutagenyc",
-        "poweroutage",
+        "charlesbassey",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "fireworks",
+      "topic": "anya taylor-joy",
       "tags": [
-        "fireworks",
+        "anyataylorjoy",
         "viral",
         "trending",
         "fyp"
@@ -61,10 +61,10 @@
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "miami heat dancer collapse",
+      "topic": "warriors game today",
       "tags": [
-        "miamiheatdancercollapse",
-        "miamiheat",
+        "warriorsgametoday",
+        "warriorsgame",
         "viral",
         "trending"
       ]
@@ -72,9 +72,9 @@
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "gabriel iglesias",
+      "topic": "anderson cooper",
       "tags": [
-        "gabrieliglesias",
+        "andersoncooper",
         "viral",
         "trending",
         "fyp"
@@ -83,9 +83,9 @@
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "florence pugh",
+      "topic": "paddy pimblett",
       "tags": [
-        "florencepugh",
+        "paddypimblett",
         "viral",
         "trending",
         "fyp"
@@ -94,9 +94,9 @@
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "brooke shields",
+      "topic": "stephen amell",
       "tags": [
-        "brookeshields",
+        "stephenamell",
         "viral",
         "trending",
         "fyp"
