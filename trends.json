@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-26T06:29:15Z",
+  "generated_at": "2026-12-27T06:19:52Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "seth meyers",
+      "topic": "landman season 3",
       "tags": [
-        "sethmeyers",
+        "landmanseason3",
+        "landmanseason",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "julian strawther",
+      "topic": "ben stiller",
       "tags": [
-        "julianstrawther",
+        "benstiller",
         "viral",
         "trending",
         "fyp"
@@ -28,9 +28,9 @@
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "martin short",
+      "topic": "kendall jenner",
       "tags": [
-        "martinshort",
+        "kendalljenner",
         "viral",
         "trending",
         "fyp"
@@ -39,9 +39,9 @@
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "charles bassey",
+      "topic": "will smith",
       "tags": [
-        "charlesbassey",
+        "willsmith",
         "viral",
         "trending",
         "fyp"
@@ -50,9 +50,9 @@
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "anya taylor-joy",
+      "topic": "mariana echeverría",
       "tags": [
-        "anyataylorjoy",
+        "marianaecheverría",
         "viral",
         "trending",
         "fyp"
@@ -61,10 +61,10 @@
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "warriors game today",
+      "topic": "prince harry and meghan markle",
       "tags": [
-        "warriorsgametoday",
-        "warriorsgame",
+        "princeharryandmeghanmarkle",
+        "princeharry",
         "viral",
         "trending"
       ]
@@ -72,31 +72,31 @@
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "anderson cooper",
+      "topic": "hogwarts legacy 2 major change",
       "tags": [
-        "andersoncooper",
+        "hogwartslegacy2majorchange",
+        "hogwartslegacy",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "paddy pimblett",
+      "topic": "powerball winning numbers",
       "tags": [
-        "paddypimblett",
+        "powerballwinningnumbers",
+        "powerballwinning",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "stephen amell",
+      "topic": "sj sharks",
       "tags": [
-        "stephenamell",
+        "sjsharks",
         "viral",
         "trending",
         "fyp"
