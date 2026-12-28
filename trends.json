@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-27T06:19:52Z",
+  "generated_at": "2026-12-28T07:14:47Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "landman season 3",
+      "topic": "space telescope",
       "tags": [
-        "landmanseason3",
-        "landmanseason",
+        "spacetelescope",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "ben stiller",
+      "topic": "sam elliott",
       "tags": [
-        "benstiller",
+        "samelliott",
         "viral",
         "trending",
         "fyp"
@@ -28,9 +28,9 @@
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "kendall jenner",
+      "topic": "sacramento weather",
       "tags": [
-        "kendalljenner",
+        "sacramentoweather",
         "viral",
         "trending",
         "fyp"
@@ -39,67 +39,67 @@
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "will smith",
+      "topic": "costco anywhere visa rewards expire",
       "tags": [
-        "willsmith",
+        "costcoanywherevisarewardsexpire",
+        "costcoanywhere",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "mariana echeverría",
+      "topic": "seahawks nfc 5th seed chances",
       "tags": [
-        "marianaecheverría",
+        "seahawksnfc5thseedchances",
+        "seahawksnfc",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "prince harry and meghan markle",
+      "topic": "buzzfeed",
       "tags": [
-        "princeharryandmeghanmarkle",
-        "princeharry",
+        "buzzfeed",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "hogwarts legacy 2 major change",
+      "topic": "blueface",
       "tags": [
-        "hogwartslegacy2majorchange",
-        "hogwartslegacy",
+        "blueface",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "powerball winning numbers",
+      "topic": "joe biden",
       "tags": [
-        "powerballwinningnumbers",
-        "powerballwinning",
+        "joebiden",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "sj sharks",
+      "topic": "brad pitt streaming movie number one",
       "tags": [
-        "sjsharks",
+        "bradpittstreamingmovienumberone",
+        "bradpitt",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     }
   ]
