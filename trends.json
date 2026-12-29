@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T07:14:47Z",
+  "generated_at": "2026-12-29T07:34:15Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "space telescope",
+      "topic": "tom felton",
       "tags": [
-        "spacetelescope",
+        "tomfelton",
         "viral",
         "trending",
         "fyp"
@@ -17,9 +17,9 @@
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "sam elliott",
+      "topic": "2026 movies",
       "tags": [
-        "samelliott",
+        "2026movies",
         "viral",
         "trending",
         "fyp"
@@ -28,9 +28,9 @@
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "sacramento weather",
+      "topic": "la weather",
       "tags": [
-        "sacramentoweather",
+        "laweather",
         "viral",
         "trending",
         "fyp"
@@ -39,31 +39,31 @@
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "costco anywhere visa rewards expire",
+      "topic": "charlie kirk",
       "tags": [
-        "costcoanywherevisarewardsexpire",
-        "costcoanywhere",
+        "charliekirk",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "seahawks nfc 5th seed chances",
+      "topic": "christian bale",
       "tags": [
-        "seahawksnfc5thseedchances",
-        "seahawksnfc",
+        "christianbale",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "buzzfeed",
+      "topic": "power",
       "tags": [
-        "buzzfeed",
+        "power",
         "viral",
         "trending",
         "fyp"
@@ -72,9 +72,9 @@
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "blueface",
+      "topic": "magnus carlsen",
       "tags": [
-        "blueface",
+        "magnuscarlsen",
         "viral",
         "trending",
         "fyp"
@@ -83,23 +83,23 @@
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "joe biden",
+      "topic": "san francisco weather",
       "tags": [
-        "joebiden",
+        "sanfranciscoweather",
+        "sanfrancisco",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "brad pitt streaming movie number one",
+      "topic": "buzzfeed",
       "tags": [
-        "bradpittstreamingmovienumberone",
-        "bradpitt",
+        "buzzfeed",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     }
   ]
