@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30T07:01:47Z",
+  "generated_at": "2026-12-31T07:05:43Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "fresno weather",
+      "topic": "san diego",
       "tags": [
-        "fresnoweather",
+        "sandiego",
         "viral",
         "trending",
         "fyp"
@@ -17,9 +17,9 @@
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "lakers standings",
+      "topic": "australian open",
       "tags": [
-        "lakersstandings",
+        "australianopen",
         "viral",
         "trending",
         "fyp"
@@ -28,9 +28,9 @@
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "a24",
+      "topic": "the office",
       "tags": [
-        "a24",
+        "theoffice",
         "viral",
         "trending",
         "fyp"
@@ -39,67 +39,67 @@
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "sfgate",
+      "topic": "the rookie cast",
       "tags": [
-        "sfgate",
+        "therookiecast",
+        "therookie",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "louisville vs auburn prediction",
+      "topic": "adam driver",
       "tags": [
-        "louisvillevsauburnprediction",
-        "louisvillevs",
+        "adamdriver",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "ryan gosling movies",
+      "topic": "paul rudd",
       "tags": [
-        "ryangoslingmovies",
-        "ryangosling",
+        "paulrudd",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "rebecca ferguson",
+      "topic": "hawaii women's basketball",
       "tags": [
-        "rebeccaferguson",
-        "viral",
-        "trending",
-        "fyp"
-      ]
-    },
-    {
-      "id": 8,
-      "category": "General Viral",
-      "topic": "aaron taylor johnson",
-      "tags": [
-        "aarontaylorjohnson",
-        "aarontaylor",
+        "hawaiiwomensbasketball",
+        "hawaiiwomens",
         "viral",
         "trending"
       ]
     },
     {
-      "id": 9,
+      "id": 8,
       "category": "General Viral",
-      "topic": "quentin grimes",
+      "topic": "2026",
       "tags": [
-        "quentingrimes",
+        "2026",
         "viral",
         "trending",
         "fyp"
+      ]
+    },
+    {
+      "id": 9,
+      "category": "General Viral",
+      "topic": "what day is it",
+      "tags": [
+        "whatdayisit",
+        "whatday",
+        "viral",
+        "trending"
       ]
     }
   ]
