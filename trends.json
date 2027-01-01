@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-31T07:05:43Z",
+  "generated_at": "2027-01-01T07:28:46Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "san diego",
+      "topic": "ryan gosling",
       "tags": [
-        "sandiego",
+        "ryangosling",
         "viral",
         "trending",
         "fyp"
@@ -17,9 +17,9 @@
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "australian open",
+      "topic": "elle fanning",
       "tags": [
-        "australianopen",
+        "ellefanning",
         "viral",
         "trending",
         "fyp"
@@ -28,31 +28,31 @@
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "the office",
+      "topic": "star wars starfighter",
       "tags": [
-        "theoffice",
+        "starwarsstarfighter",
+        "starwars",
+        "viral",
+        "trending"
+      ]
+    },
+    {
+      "id": 4,
+      "category": "General Viral",
+      "topic": "willem dafoe",
+      "tags": [
+        "willemdafoe",
         "viral",
         "trending",
         "fyp"
       ]
     },
     {
-      "id": 4,
-      "category": "General Viral",
-      "topic": "the rookie cast",
-      "tags": [
-        "therookiecast",
-        "therookie",
-        "viral",
-        "trending"
-      ]
-    },
-    {
       "id": 5,
       "category": "General Viral",
-      "topic": "adam driver",
+      "topic": "lindsay lohan",
       "tags": [
-        "adamdriver",
+        "lindsaylohan",
         "viral",
         "trending",
         "fyp"
@@ -61,9 +61,9 @@
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "paul rudd",
+      "topic": "ken jeong",
       "tags": [
-        "paulrudd",
+        "kenjeong",
         "viral",
         "trending",
         "fyp"
@@ -72,34 +72,34 @@
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "hawaii women's basketball",
+      "topic": "ktvb",
       "tags": [
-        "hawaiiwomensbasketball",
-        "hawaiiwomens",
-        "viral",
-        "trending"
-      ]
-    },
-    {
-      "id": 8,
-      "category": "General Viral",
-      "topic": "2026",
-      "tags": [
-        "2026",
+        "ktvb",
         "viral",
         "trending",
         "fyp"
       ]
     },
     {
-      "id": 9,
+      "id": 8,
       "category": "General Viral",
-      "topic": "what day is it",
+      "topic": "space needle fireworks",
       "tags": [
-        "whatdayisit",
-        "whatday",
+        "spaceneedlefireworks",
+        "spaceneedle",
         "viral",
         "trending"
+      ]
+    },
+    {
+      "id": 9,
+      "category": "General Viral",
+      "topic": "stranger things",
+      "tags": [
+        "strangerthings",
+        "viral",
+        "trending",
+        "fyp"
       ]
     }
   ]
