@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-01T07:28:46Z",
+  "generated_at": "2027-01-02T06:57:00Z",
   "source": "google-trends-rss",
   "count": 9,
   "trends": [
     {
       "id": 1,
       "category": "General Viral",
-      "topic": "ryan gosling",
+      "topic": "joseph baena",
       "tags": [
-        "ryangosling",
+        "josephbaena",
         "viral",
         "trending",
         "fyp"
@@ -17,9 +17,9 @@
     {
       "id": 2,
       "category": "General Viral",
-      "topic": "elle fanning",
+      "topic": "cuban drones",
       "tags": [
-        "ellefanning",
+        "cubandrones",
         "viral",
         "trending",
         "fyp"
@@ -28,10 +28,10 @@
     {
       "id": 3,
       "category": "General Viral",
-      "topic": "star wars starfighter",
+      "topic": "mortgage loan rates today",
       "tags": [
-        "starwarsstarfighter",
-        "starwars",
+        "mortgageloanratestoday",
+        "mortgageloan",
         "viral",
         "trending"
       ]
@@ -39,20 +39,20 @@
     {
       "id": 4,
       "category": "General Viral",
-      "topic": "willem dafoe",
+      "topic": "how many episodes in season 3 of p valley",
       "tags": [
-        "willemdafoe",
+        "howmanyepisodesinseason3ofpvalley",
+        "howmany",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     },
     {
       "id": 5,
       "category": "General Viral",
-      "topic": "lindsay lohan",
+      "topic": "iphone 20",
       "tags": [
-        "lindsaylohan",
+        "iphone20",
         "viral",
         "trending",
         "fyp"
@@ -61,9 +61,9 @@
     {
       "id": 6,
       "category": "General Viral",
-      "topic": "ken jeong",
+      "topic": "hayden christensen",
       "tags": [
-        "kenjeong",
+        "haydenchristensen",
         "viral",
         "trending",
         "fyp"
@@ -72,9 +72,9 @@
     {
       "id": 7,
       "category": "General Viral",
-      "topic": "ktvb",
+      "topic": "rosario dawson",
       "tags": [
-        "ktvb",
+        "rosariodawson",
         "viral",
         "trending",
         "fyp"
@@ -83,23 +83,23 @@
     {
       "id": 8,
       "category": "General Viral",
-      "topic": "space needle fireworks",
+      "topic": "superbad",
       "tags": [
-        "spaceneedlefireworks",
-        "spaceneedle",
+        "superbad",
         "viral",
-        "trending"
+        "trending",
+        "fyp"
       ]
     },
     {
       "id": 9,
       "category": "General Viral",
-      "topic": "stranger things",
+      "topic": "in a world full of zombies i'm the only one who doesn't get attacked",
       "tags": [
-        "strangerthings",
+        "inaworldfullofzombiesimtheonlyonewhodoesntgetattacked",
+        "ina",
         "viral",
-        "trending",
-        "fyp"
+        "trending"
       ]
     }
   ]
